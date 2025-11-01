@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Herdsman Auto Service</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  
+</svg>
+  <style>
+    body {
+      background-color: #f9f9f9;
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+    }
+
+    
+    h2, h3 {
+      font-weight: 700;
+    }
+
+    .highlight {
+      color: #e63939;
+    }
+    .active{
+  color: red;
+  background:rgb(194, 144, 144);
+  border-radius: 15px;
+}
+
+  /* Hero Section */
+    .hero-section {
+      position: relative;
+      width: 100%;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+    .her{
+      background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiJq7JM04pyYpiRRudwWIjq4DsbM-6v3dd-g&s') center center/cover no-repeat;
+    
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 2;
+      font-size: 3rem;
+      font-weight: 700;
+      
+    }
+
+    .hero-text span {
+      color: #e63939;
+    }
+
+    /* Table Section */
+    .hours-table {
+      position: relative;
+      top: -80px;
+      background: white;
+      width: 90%;
+      max-width: 900px;
+      
+      margin: 0 auto;
+      border-radius: 10px;
+      box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      text-align: center;
+      vertical-align: middle;
+      padding: 15px;
+    }
+
+    .hours-table th {
+      background-color: #f8f8f8;
+      font-weight: 600;
+    }
+
+    .hours-table tr td:first-child {
+      font-weight: 600;
+    }
+
+    .hours-table .highlight {
+      background-color: #e63939;
+      color: white;
+      font-weight: bold;
+    }
+
+    .hours-table td {
+      border: 1px solid #ddd;
+    }
+
+    @media (max-width: 768px) {
+      .hero-text {
+        font-size: 2rem;
+      }
+      .hours-table {
+        top: -50px;
+      }
+    }
+
+
+    /* Header */
+    .page-header {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    /* Contact section */
+    .contact-section {
+      padding: 40px 0;
+    }
+
+    .contact-box {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0.1);
+      padding:30px;
+    }
+
+    .contact-info i {
+      color: #e63939;
+      font-size: 1.3rem;
+      margin-right: 10px;
+      
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      border: 1px solid #cc2f2f;
+      padding: 10px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      border: 1px solid #e63939;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      padding: 10px;
+      width: 100%;
+    }
+
+    .btn-submit {
+      background-color: #e63939;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 10px 30px;
+      border: none;
+    }
+
+    .btn-submit:hover {
+      background-color: #cc2f2f;
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      padding: 50px 0;
+    }
+
+    .review-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .review-card img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .review-card h6 {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .review-date {
+      font-size: 0.9rem;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .read-more-btn {
+      background-color: #e63939;
+      color: #fff;
+      border: none;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .review-stars i {
+      color: #ffb400;
+    }
+
+    .google-icon {
+      width: 25px;
+      position: absolute;
+      top: 15px;
+      right: 15px;
+    }
+     
+    
+    .divider-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 50px auto;
+      width: 90%;
+      max-width: 900px;
+    }
+
+    .divider-line {
+      flex: 1;
+      height: 2px;
+      background-color: #c0392b;
+      opacity: 0.6;
+    }
+
+    .divider-text {
+      margin: 0 20px;
+      text-align: center;
+    }
+
+    .divider-text h2 {
+      font-family: 'Brush Script MT', cursive;
+      color: #c0392b;
+      font-size: 2rem;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .divider-text p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #333;
+      letter-spacing: 0.5px;
+    }
+      .footer {
+      background-color: #333;
+      color: black;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+   
+  
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg bg-light fixed-top shadow-sm">
+    <div class="container">
+    <div class="divider-text">
+      <h2>Herdsman</h2>
+      <p>Auto Service</p>
+    </div>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown">Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="nav-link" href="services.html">Car Service</a></li>
+              <li><a class="nav-link" href="#">Tyres</a></li>
+              <li><a class="nav-link" href="#">Battery</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="motorin tips.html">Motoring Tips</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact us.html">Contact Us</a></li>
+        </ul>
+        <a href="#" class="btn btn-danger rounded-pill ms-3">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Hero Section -->
+     <section class="her">
+  <section class="hero-section">
+    
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      Contact <span>Us</span>
+    </div>
+  </section>  
+   
+
+  <!-- Hours Table Section -->
+  <div class="hours-table table-responsive">
+    <table class="table table-bordered m-0">
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th class="highlight">Friday</th>
+          <th>Saturday</th>
+          <th>Sunday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Open Hours</strong></td>
+          <td>7:30 am</td>
+          <td>7:30 am</td>
+          <td>7:30 am</td>
+          <td>7:30 am</td>
+          <td class="highlight">7:30 am</td>
+          <td>Closed</td>
+          <td>Closed</td>
+        </tr>
+        <tr>
+          <td><strong>Close Hours</strong></td>
+          <td>4:30 pm</td>
+          <td>4:30 pm</td>
+          <td>4:30 pm</td>
+          <td>4:30 pm</td>
+          <td class="highlight">4:30 pm</td>
+          <td>Closed</td>
+          <td>Closed</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+   </section>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h2>Herdsman <span class="highlight">Auto Service</span></h2>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact-section container">
+    <div class="row g-4">
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <div class="contact-box">
+          <h4>Contact <span class="highlight">Us</span></h4>
+          <div class="contact-info  mt-3">
+            <p><i class="fa-solid fa-location-dot"></i> 8/5 Pearson Way, Osborne Park WA 6017</p>
+            <p><i class="fa-solid fa-envelope"></i> herdauto@iinet.net.au</p>
+            <p><i class="fa-solid fa-fax"></i> 9445 7160</p>
+            <p><i class="fa-solid fa-phone"></i> (08) 9446 3424</p>
+          </div>
+          <p class="mt-4">
+            You may also contact us by completing and submitting the following form. 
+            Please contact us regarding your service enquiries or if you have any feedback on our services or website. 
+            Exceptuer sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-6">
+        <div class="contact-box contact-form">
+          <h4>Contact <span class="highlight">Form:</span></h4>
+          <form>
+            <select>
+              <option>Please Select</option>
+              <option>General Enquiry</option>
+              <option>Book a Service</option>
+              <option>Feedback</option>
+            </select>
+            <input type="text" placeholder="Name" required>
+            <input type="text" placeholder="Mobile No." required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="4" placeholder="Message"></textarea>
+            <button type="submit" class="btn-submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section class="reviews-section container">
+    <h3 class="text-center">Customer Reviews <span class="highlight">On Google</span></h3>
+    <div class="row mt-4 g-4 justify-content-center">
+      <!-- Review 1 -->
+      <div class="col-md-4">
+        <div class="review-card position-relative">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Bev Ewen">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgQW9R_RJ67Vcif_DsI4hgAS-uKBtgrpaGYQ&s" class="google-icon" alt="Google Logo">
+          <h6>Bev Ewen</h6>
+          <div class="review-date">7 June 2019</div>
+          <p>Herdsman Auto Service has looked after our cars for at least 20 years. The service we have received has been spot on...</p>
+          <button class="read-more-btn">Read More</button>
+          <div class="review-stars mt-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="col-md-4">
+        <div class="review-card position-relative">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Penelope Kennish">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgQW9R_RJ67Vcif_DsI4hgAS-uKBtgrpaGYQ&s" class="google-icon" alt="Google Logo">
+          <h6>Penelope Kennish</h6>
+          <div class="review-date">20 May 2019</div>
+          <p>John and his team have always impressed me with the speed, advice and honesty. They have been my mechanic for years...</p>
+          <button class="read-more-btn">Read More</button>
+          <div class="review-stars mt-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="col-md-4">
+        <div class="review-card position-relative">
+          <img src="https://randomuser.me/api/portraits/men/60.jpg" alt="John Cloake">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgQW9R_RJ67Vcif_DsI4hgAS-uKBtgrpaGYQ&s" class="google-icon" alt="Google Logo">
+          <h6>John Cloake</h6>
+          <div class="review-date">18 May 2019</div>
+          <p>Herdsman Auto are excellent. They know what they are doing and always give an honest appraisal of work required...</p>
+          <button class="read-more-btn">Read More</button>
+          <div class="review-stars mt-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ <div class="divider-container">
+    <div class="divider-line"></div>
+
+    <div class="divider-text">
+      <h2>Herdsman</h2>
+      <p>Auto Service</p>
+    </div>
+
+    <div class="divider-line"></div>
+  </div>
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer bg-white py-5 text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5><samp class="text-danger">Get</samp> In Touch</h5>
+          
+          <p>8/5 Pearson Way, OSBORNE PARK WA 6017</p>
+          <p>📞 (08) 9446 2124</p>
+          <p>✉ herdsman@inet.net.au</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Follow Us</h5>
+          <i class="bi bi-facebook "></i>
+          <i class="fa-solid ">✉</i>
+          <i class="bi bi-instagram"></i>
+          <div class="d-flex justify-content-center gap-3">
+            <a href="#"><i class="bi bi-facebook fs-4 text-dark"></i></a>
+            <a href="#"><i class="bi bi-instagram fs-4 text-dark"></i></a>
+            <a href="#"><i class="bi bi-envelope fs-4 text-dark"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5><samp class="text-danger">Our</samp> Services</h5>
+          <p>H92 Auto</p>
+          <p>Prake Service</p>
+          <p>H.A. ̄Euro</p>
+          <p>Driveline & <br>Suspension</p>
+        </div>
+      </div>
+      <p class="text-white small mt-4 bg-danger ">
+        © Herdsman Auto Service All Rights Reserved. Contents and pictures On This Website Are The copyright Of headrsmen Auto ServiceTM
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="script.js"></script>  
+
+</body>
+</html

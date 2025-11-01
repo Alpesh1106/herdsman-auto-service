@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motoring Tips | Herdsman Auto Service</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f5f5f5;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .active{
+  color: red;
+  background:rgb(194, 144, 144);
+  border-radius: 15px;
+}
+  .navbar {
+      background-color: #333;
+    }
+
+    .navbar-brand {
+      color: #ff4d4d !important;
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+
+    .nav-link {
+      color: rgb(44, 43, 43) !important;
+      margin-right: 15px;
+    }
+
+    .nav-link:hover {
+      color: #ff4d4d !important;
+    }
+
+    .btn-book {
+      background-color: #ff4d4d;
+      color: white;
+      font-weight: 600;
+      border-radius: 20px;
+    }
+
+    .btn-book:hover {
+      background-color: #e63939;
+    }    /* Header image section */
+    .hero-section {
+      position: relative;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-section img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .hero-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 2.5rem;
+      font-weight: 700;
+      padding: 10px 30px;
+      border-radius: 10px;
+    }
+
+    /* Content sections */
+    .content-section {
+      padding: 50px 15px;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #ff4d4d;
+    }
+
+    .content-section p {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    ul {
+      color: #000;
+      line-height: 1.8;
+    }
+
+    .highlight {
+      color: #ff4d4d;
+      font-weight: 600;
+    }
+ 
+    
+    .divider-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 50px auto;
+      width: 90%;
+      max-width: 900px;
+    }
+
+    .divider-line {
+      flex: 1;
+      height: 2px;
+      background-color: #c0392b;
+      opacity: 0.6;
+    }
+
+    .divider-text {
+      margin: 0 20px;
+      text-align: center;
+    }
+
+    .divider-text h2 {
+      font-family: 'Brush Script MT', cursive;
+      color: #c0392b;
+      font-size: 2rem;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .divider-text p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #333;
+      letter-spacing: 0.5px;
+    } 
+
+    .footer {
+      background-color: #333;
+      color: black;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+   
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light fixed-top shadow-sm">
+    <div class="container">
+    <div class="divider-text">
+      <h2>Herdsman</h2>
+      <p>Auto Service</p>
+    </div>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown">Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="nav-link" href="services.html">Car Service</a></li>
+              <li><a class="nav-link" href="#">Tyres</a></li>
+              <li><a class="nav-link" href="#">Battery</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="motorin tips.html">Motoring Tips</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact us.html">Contact Us</a></li>
+        </ul>
+        <a href="#" class="btn btn-danger rounded-pill ms-3">Book Now</a>
+      </div>
+    </div>
+  </nav>
+ <!-- Hero Section -->
+  <section class="hero-section">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiJq7JM04pyYpiRRudwWIjq4DsbM-6v3dd-g&s" alt="Car repair">
+    <div class="hero-text">Motoring <samp class="text-danger">Tips </samp></div>
+  </section>
+
+  <!-- Motoring Tips Section -->
+  <section class="content-section container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2 class="section-title">Motoring <span class="highlight">Tips:</span></h2>
+        <ul>
+          <li>Engine Oil Level.</li>
+          <li>Coolant Level.</li>
+          <li>Brake Fluid Level.</li>
+        </ul>
+        <p>
+          There is no substitute for regular car servicing which will help keep your car safe and reliable.
+          Weekly and monthly checks between car services can help you get the most from your car and also help
+          to alert you to any problems and help avoid expensive repairs. Weekly checks should include:
+        </p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgOJl0sOa2GGc1_5UfnbkoeC49VIQmpIvz2zCrGj-76JwA1BfkpXECKHHgij_BSTMyOEQ&usqp=CAU" class="img-fluid rounded shadow w-100" alt="Mechanic working">
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Checks Section -->
+  <section class="content-section bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center mb-4 mb-md-0">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuZogH_XYkzul8695wau1Nc6f0kOIS_ZjijA&s" class="  w-100 rounded shadow" alt="Mechanic checking car">
+        </div>
+        <div class="col-md-6">
+          <h2 class="section-title">Monthly Checks <span class="highlight">Should Include:</span></h2>
+          <ul>
+            <li>Battery.</li>
+            <li>Power Steering.</li>
+            <li>Transmission Fluid Levels.</li>
+          </ul>
+          <p>
+            Tyres are also important to check monthly and often neglected. Correct tyre pressures will help
+            you gain the most from your tyre life and help vehicle handling and economy. Your owners’ manual
+            will outline the correct and safe procedure for checking these oil and fluid levels and the type
+            of oil and fluid used if top-up is required.
+          </p>
+          <p>
+            If you are having any difficulties with these checks, give us a call and we can help guide you through
+            or drop by and we can do it for you.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <div class="divider-container">
+    <div class="divider-line"></div>
+
+    <div class="divider-text">
+      <h2>Herdsman</h2>
+      <p>Auto Service</p>
+    </div>
+
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer bg-white py-5 text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5><samp class="text-danger">Get</samp> In Touch</h5>
+          
+          <p>8/5 Pearson Way, OSBORNE PARK WA 6017</p>
+          <p>📞 (08) 9446 2124</p>
+          <p>✉ herdsman@inet.net.au</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5 class="text-danger">Follow Us</h5>
+            <i class="bi bi-facebook "></i>
+          <i class="fa-solid ">✉</i>
+          <i class="bi bi-instagram"></i>
+        
+          <div class="d-flex justify-content-center gap-3">
+            <a href="#"><i class="bi bi-facebook fs-4 text-dark"></i></a>
+            <a href="#"><i class="bi bi-instagram fs-4 text-dark"></i></a>
+            <a href="#"><i class="bi bi-envelope fs-4 text-dark"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5><samp class="text-danger">Our</samp> Services</h5>
+          <p>H92 Auto</p>
+          <p>Prake Service</p>
+          <p>H.A. ̄Euro</p>
+          <p>Driveline & <br>Suspension</p>
+        </div>
+      </div>
+      <p class="text-white small mt-4 bg-danger ">
+        © Herdsman Auto Service All Rights Reserved. Contents and pictures On This Website Are The copyright Of headrsmen Auto ServiceTM
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="script.js"></script>  
+
+</body>
+</html>
